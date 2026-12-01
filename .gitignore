@@ -1,0 +1,19 @@
+# Arduino CLI / IDE build output (regenerable from the .ino sketches)
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Editor/IDE cruft
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Extracted copy of the Edge Impulse library (regenerate by unzipping
+# Model_MFE/ei-tinyml-arduino-1.0.3-impulse-#1.zip via Arduino IDE ->
+# Sketch -> Include Library -> Add .ZIP Library)
+Model_MFE/tinyml_inferencing/
